@@ -1,0 +1,15 @@
+{
+  "schema": 1,
+  "include": [
+    "*.m3d",
+    "*.a3d",
+    "*.cdw",
+    "*.frw",
+    "*.spw",
+    "*.mkga.json"
+  ],
+  "exclude": [
+    "~$*",
+    "*.bak"
+  ]
+}
